@@ -45,10 +45,6 @@ The Multiple Linear Regression model achieved the following results:
 
 The model achieved an R² Score of approximately **86.18%**, indicating that it explains about 86.18% of the variation in salaries within the test dataset.
 
-## Technologies
-Python | Pandas | Matplotlib | Scikit-learn
 
 ## Conclusion
 This project demonstrates how Multiple Linear Regression can be used to predict employee salaries based on demographic, educational, and professional factors.
-
-The results show promising predictive performance and provide insights into the relationship between employee characteristics and salary.
